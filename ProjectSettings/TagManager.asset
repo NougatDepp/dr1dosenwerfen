@@ -8,6 +8,9 @@ TagManager:
   - Can
   - Ball
   - Death
+  - Mole
+  - Hammer
+  - Score
   layers:
   - Default
   - TransparentFX
