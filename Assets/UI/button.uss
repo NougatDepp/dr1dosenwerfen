@@ -1,0 +1,29 @@
+:root {
+}
+
+.button {
+    color: rgb(0, 1, 89);
+    background-color: rgb(180, 227, 255);
+    font-size: 22px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    transition-duration: 0.5s;
+}
+
+.button:hover {
+    scale: 1.03 1.03 1.03;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-left-color: rgb(0, 43, 255);
+    border-right-color: rgb(0, 43, 255);
+    border-top-color: rgb(0, 43, 255);
+    border-bottom-color: rgb(0, 43, 255);
+}
+
+
+
+
