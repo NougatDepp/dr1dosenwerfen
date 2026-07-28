@@ -11,6 +11,10 @@ TagManager:
   - Mole
   - Hammer
   - Score
+  - ButtonBase
+  - Button
+  - HighStrikerTarget
+  - HSSLider
   layers:
   - Default
   - TransparentFX

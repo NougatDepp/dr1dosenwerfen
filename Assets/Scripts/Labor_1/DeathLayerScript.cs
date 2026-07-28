@@ -24,10 +24,6 @@ public class DeathLayerScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider collision)
     {
-        if(collision.gameObject.tag == "Ball")
-        {
-            Destroy(collision.gameObject);
-        }
         if(collision.gameObject.tag != "Can") return;
         counter++;
     }

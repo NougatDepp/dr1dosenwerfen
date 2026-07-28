@@ -13,12 +13,6 @@ public class CanScript : MonoBehaviour
         myRotation = gameObject.transform.rotation;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
 
 
     public void reset()
